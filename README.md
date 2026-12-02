@@ -1,3 +1,4 @@
+
 Arduino Uno, 16x2 I2C LCD ekran, push buton ve buzzer kullanılarak geliştirilmiş gömülü sistem oyun uygulaması. Proje, I2C haberleşme protokolü, LCD üzerinde özel piksel karakter (5x8) tanımlama ve `millis()` tabanlı zamanlama pratiği amacıyla geliştirilmiştir.
 
 ## Kullanılan Malzemeler
@@ -32,3 +33,6 @@ Arduino Uno, 16x2 I2C LCD ekran, push buton ve buzzer kullanılarak geliştirilm
 ## Gerekli Kütüphaneler
 - `Wire.h` (Arduino IDE ile yerleşik gelir)
 - `LiquidCrystal_I2C.h`
+  
+## DEMO OYNANIŞ
+- https://github.com/user-attachments/assets/739b7f81-23dd-4fed-8ab9-f50fbaf77de9
