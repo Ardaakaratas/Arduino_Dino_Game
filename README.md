@@ -1,40 +1,39 @@
-# Arduino 16x2 I2C LCD Dino Oyunu
+# Arduino 16x2 I2C LCD Dino Game
 
-Arduino Uno, 16x2 I2C LCD ekran, push buton ve buzzer kullanılarak geliştirilmiş gömülü sistem oyun uygulaması. Proje, I2C haberleşme protokolü, LCD üzerinde özel piksel karakter (5x8) tanımlama ve `millis()` tabanlı zamanlama pratiği amacıyla geliştirilmiştir.
+An embedded system game built using an Arduino Uno, a 16x2 I2C LCD display, a push button, and a buzzer. This project was developed to practice the I2C communication protocol, custom 5x8 pixel character creation on an LCD, and `millis()`-based timing.
 
-## Kullanılan Malzemeler
+## Components Used
 - Arduino Uno
-- 16x2 I2C LCD Ekran (`0x27` adresi)
-- 1 adet Push Buton
-- 1 adet Buzzer
-- Breadboard ve jumper kablolar
+- 16x2 I2C LCD Display (`0x27` address)
+- 1× Push Button
+- 1× Buzzer
+- Breadboard and jumper wires
 
-## Pin Bağlantıları
+## Pin Connections
 
-**16x2 I2C LCD Ekran**
+**16x2 I2C LCD Display**
 - **VCC:** 5V
 - **GND:** GND
 - **SDA:** A4
 - **SCL:** A5
 
-**Push Buton**
-- **Sinyal:** Dijital Pin 2 (`INPUT_PULLUP`)
-- **Diğer Uç:** GND
+**Push Button**
+- **Signal:** Digital Pin 2 (`INPUT_PULLUP`)
+- **Other Leg:** GND
 
 **Buzzer**
-- **Pozitif (+):** Dijital Pin 3
-- **Negatif (-):** GND
+- **Positive (+):** Digital Pin 3
+- **Negative (-):** GND
 
-## Özellikler
-- `LiquidCrystal_I2C` ile özel 5x8 karakter matrisleri (dinozor, 3 farklı boyda kaktüs ve kuş)
-- `millis()` tabanlı akıcı oyun döngüsü ve çarpışma kontrolü
-- Skor takibi ve ilerledikçe artan oyun hızı
-- Buzzer ile başlangıç, zıplama ve oyun sonu ses efektleri
+## Features
+- Custom 5x8 character matrices using `LiquidCrystal_I2C` (dinosaur, 3 different cactus sizes, and a bird)
+- Smooth `millis()`-based game loop and collision detection
+- Score tracking with progressively increasing game speed
+- Start, jump, and game-over sound effects via buzzer
 
-## Gerekli Kütüphaneler
-- `Wire.h` (Arduino IDE ile yerleşik gelir)
+## Required Libraries
+- `Wire.h` (built into Arduino IDE)
 - `LiquidCrystal_I2C.h`
-
   
 ## DEMO OYNANIŞ
 - https://github.com/user-attachments/assets/739b7f81-23dd-4fed-8ab9-f50fbaf77de9
